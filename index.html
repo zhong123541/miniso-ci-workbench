@@ -711,7 +711,7 @@
    单文件、零依赖、离线可用。数据快照 + 手动更新。
    ========================================================= */
 
-const SNAPSHOT_DATE = '2026-12-12';
+const SNAPSHOT_DATE = '2026-12-13';
 
 /* ---------- 品牌 ---------- */
 const BRANDS = [
@@ -809,6 +809,17 @@ const SEED_EVENTS = [
   },
   {
     "date": "2026-12-12",
+    "brand": "popmart",
+    "type": "战略",
+    "market": "中国",
+    "title": "泡泡玛特跻身中国500强",
+    "impact": 3,
+    "note": "入榜反映规模与品牌力提升，可作为其国内地位对标名创的参考指标。",
+    "source": "中访网",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tM2paSDR6QjBXMlFhUUdvOWNTMTFBb1FyeU1CVVJPZ0ZYZG1sNk9HV2tTcVdzdVhEaDd4aTJfWE9VcVZIclRmLUZaRkd1Nmswa01PQw?oc=5"
+  },
+  {
+    "date": "2026-12-12",
     "brand": "miniso",
     "type": "产品",
     "market": "中国",
@@ -823,11 +834,11 @@ const SEED_EVENTS = [
     "brand": "miniso",
     "type": "舆情",
     "market": "欧洲",
-    "impact": 5,
-    "title": "名创优品荷兰运营公司宣告破产，18家门店仍营业",
-    "note": "欧洲特许经营主体破产暴露海外扩张的治理与资金风险，需跟踪门店是否关停及对欧洲加盟商信心的连锁影响。",
-    "source": "观点网",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kbzQ4emstNGVmR0U3WElqWXV3SzJEYWx6VDMwclgyWnJLX2VNRzFlcFFUVzFyVGdSM3F5eWxvZmllTEs3MXF3TnBLeGdMZw?oc=5"
+    "impact": 4,
+    "title": "名创优品荷兰运营公司破产，18家门店仍营业",
+    "note": "欧洲子公司破产但门店续营，需跟踪是否波及欧洲其他市场及加盟模式风险。",
+    "source": "国际金融报",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pRjFjNk90cjB5ai1MTE84MEhnZURaZ3AxYkJIbkZ4a29lSXhsdF82ZkhkMTlUeVAxUENMblhKcm5peWl4akk1c3JhVVF0VHBWNWdVcWNBUExTOXdINFV0SHVCWQ?oc=5"
   },
   {
     "date": "2026-12-11",
@@ -835,10 +846,21 @@ const SEED_EVENTS = [
     "type": "联名",
     "market": "全球",
     "impact": 4,
-    "title": "名创优品抢先与《复联5》达成联名",
-    "note": "头部好莱坞IP联名抢跑，显示其IP授权谈判效率；需评估对TOP TOY等潮玩竞品的IP资源挤压。",
+    "title": "名创优品抢先联名《复联5》",
+    "note": "头部好莱坞IP联名抢跑，强化全球IP授权能力，对泡泡玛特IP矩阵构成直接竞争。",
     "source": "36Kr",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UaFhnUXZOR3NuVzAxY1FwelFjeDhSdGsxNnA5YjVVVFJVODR6ZVRNbVBjUW82amFvNUxJWnM4ZmZEOVAzczE1azgyVmNvdw?oc=5"
+  },
+  {
+    "date": "2026-12-11",
+    "brand": "miniso",
+    "type": "营销",
+    "market": "中国",
+    "impact": 3,
+    "title": "时代少年团出任名创优品全球代言人",
+    "note": "顶流男团代言拉动年轻客群与话题度，需观察其对国内同店销售的转化效果。",
+    "source": "微博",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HTDJJTUxZQXBmcG1tLTEyQ25VajZLWEF2eVlFXzk4eVBZdFoyZWh0TE0zdGZfclphUVo5M1RfU3Z4b25GcEx3eW02TWpINTh6c0tOVGk1QUpHN0lENThEeUJfVmd3S2s1cmFJ?oc=5"
   },
   {
     "date": "2026-12-11",
@@ -846,10 +868,54 @@ const SEED_EVENTS = [
     "type": "开店",
     "market": "北美",
     "impact": 5,
-    "title": "泡泡玛特纽约第五大道全球旗舰店开业",
-    "note": "美国全球旗舰店落地标志北美直营战略升级，将直接争夺核心商圈客流，需跟踪后续开店节奏与本地化选品。",
+    "title": "泡泡玛特美国首家全球旗舰店12月18日开业",
+    "note": "纽约第五大道旗舰店标志其北美直营升级，是出海战略关键节点，需跟踪后续开店节奏。",
     "source": "Business Wire",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU1poYktZY3BQSVo4b040MW1XR2tVbGt5dGVlek55SVNLamVmNUs2dDBoQnNCRlpnRmFTRndfNWNONnhIU0JxS283UlIyZFlnYW9SQ1lON2hpMm9oN0wzNFpnQ25Ub1Z0d21EQzItZWVQR0J1bEJNMWlQXzlTb0VBR1k2VnNJellQc2daUUJrYWg4VC1CNjlyTnF1Nzd3dVctV2hXUEowbDdDZ1hzNmpseExvS3Mtb1BxSllOQVMzWVAwUzNaUmhjX1pHVnNHUQ?oc=5"
+  },
+  {
+    "date": "2026-12-11",
+    "brand": "popmart",
+    "type": "联名",
+    "market": "全球",
+    "impact": 3,
+    "title": "泡泡玛特与EXO联名推出耳机包等周边",
+    "note": "借韩流IP拓展品类至实用周边，显示其IP变现从盲盒向生活方式延伸。",
+    "source": "新浪网",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JbW5ZXzlpV3Y3a0p0UkJBTjNUWWI2VHZhck1BWlh5LVNhODdUbVNmTzVqdUI0aUZDYzhSazY2YncxN1RkaGE4TWxRMGIzOENKSVlGd0hpM3VGTVh5QnNKQVpKSQ?oc=5"
+  },
+  {
+    "date": "2026-12-11",
+    "brand": "popmart",
+    "type": "联名",
+    "market": "东南亚",
+    "impact": 3,
+    "title": "UGREEN与泡泡玛特HACIPUPU联名充电配件东南亚开售",
+    "note": "3C联名落地东南亚多国，是IP授权跨品类扩张信号，需关注其对区域渠道的带动。",
+    "source": "GadgetMatch",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzJFbmRXeFFYR0prRUNEVFZ5T1p1bUwza3NvbkkwYnVPYUZJYWxRUEp5M1J4bHVzU0pQWmw3S0JMSG1GSGk1VU54QmZYbWhZc09ySTRCdFJJamk5SC1SMmdISEt2X3NIdFhPSkV4ZExRVTRZYngzMnZCakJRY1QxaXpSNzItQmlMbFp1ZkV3ZW41WWp1UU9VNWw4MVRiRVprUHo1SVpuSU55eGR0NlBPRkFHWGNMQlRpd1BN?oc=5"
+  },
+  {
+    "date": "2026-12-11",
+    "brand": "popmart",
+    "type": "舆情",
+    "market": "中国",
+    "impact": 2,
+    "title": "郭麒麟调侃泡泡玛特为最大博彩公司",
+    "note": "盲盒博彩争议再被放大，监管与舆论风险需持续监测，可能影响营销口径。",
+    "source": "网易新闻客户端",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xREU1Mzg3NHJMWWgwWHNrb1R4bktFS2hDQnFxQWhfWXdqRFJEc3E0TTJuck8xOFphOGxVMllzREtRaG01NHZCajhycUlEeGF4VjRJWC1TdDZIeWpSNThLM1BEUQ?oc=5"
+  },
+  {
+    "date": "2026-12-11",
+    "brand": "miniso",
+    "type": "舆情",
+    "market": "欧洲",
+    "impact": 5,
+    "title": "名创优品荷兰运营公司宣告破产，18家门店仍营业",
+    "note": "欧洲特许经营主体破产暴露海外扩张的治理与资金风险，需跟踪门店是否关停及对欧洲加盟商信心的连锁影响。",
+    "source": "观点网",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kbzQ4emstNGVmR0U3WElqWXV3SzJEYWx6VDMwclgyWnJLX2VNRzFlcFFUVzFyVGdSM3F5eWxvZmllTEs3MXF3TnBLeGdMZw?oc=5"
   },
   {
     "date": "2026-12-11",
@@ -872,17 +938,6 @@ const SEED_EVENTS = [
     "note": "借K-pop顶流IP切入粉丝经济，强化亚洲及全球年轻客群，需评估其对名创优品明星代言打法的对冲。",
     "source": "新浪网",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NQzgwOHZubjFNOTN4VGNMT1FyZ3FlNVN0MDA4NGlwS1FtZEdxUW9OWDBHM3cwY0JuVld2R3drMlREcTZrSERFT1FBMEcyb1pXaC1HMFM3R25Bcjg3QUNqZlA4MA?oc=5"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "popmart",
-    "type": "舆情",
-    "market": "中国",
-    "impact": 2,
-    "title": "郭麒麟调侃泡泡玛特为境内最大博彩公司引热议",
-    "note": "盲盒博彩属性争议再被放大，监管与舆论风险信号，需跟踪是否引发合规讨论波及整个潮玩行业。",
-    "source": "网易新闻客户端",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xREU1Mzg3NHJMWWgwWHNrb1R4bktFS2hDQnFxQWhfWXdqRFJEc3E0TTJuck8xOFphOGxVMllzREtRaG01NHZCajhycUlEeGF4VjRJWC1TdDZIeWpSNThLM1BEUQ?oc=5"
   },
   {
     "date": "2026-12-11",
@@ -1224,61 +1279,6 @@ const SEED_EVENTS = [
     "note": "启用头部流量艺人任全球代言人，是TOP TOY强化品牌认知与出海声量的动作，需跟踪其联名与门店投放节奏。",
     "source": "微博",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YVGJaNFYxUnNHX3Y2SlZsRGxzUUhqaHJjXzZ1bDBWbk9lbkYzLTR3RHZXX0s1dndfWllJcmoxZjg1aVo1WUk0RXJ4cVd1dDIzU3hpTE4xbTRvV19uN2o0WEhOUTZmS3U5bXJn?oc=5"
-  },
-  {
-    "date": "2026-12-07",
-    "brand": "daiso",
-    "type": "舆情",
-    "market": "日本",
-    "impact": 4,
-    "title": "大创泄露超26万条客户信息并暂停全店特别订购",
-    "note": "数据泄露叠加业务暂停，可能影响日本消费者信任与门店运营，是竞品可借势的窗口期。",
-    "source": "ASCII.jp",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QTHBzeHdVd2VIeWN6YXhoaTJRNGhMWEZJRHlkcjlWTWNMU0xOM0xsQVpjTWVSYTZjdnFFeWRoYmw1dWhiRDQ3MkpsYmdWMUowOGZvLTMwejk?oc=5"
-  },
-  {
-    "date": "2026-12-07",
-    "brand": "fivebelow",
-    "type": "财报",
-    "market": "北美",
-    "impact": 3,
-    "title": "花旗将Five Below目标价从265美元下调至235美元",
-    "note": "投行下调目标价反映对假日季与客流预期转弱，需跟踪其后续同店数据对低价零售赛道的指引。",
-    "source": "Moomoo",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGFhZUIxNnVVNWFxSkJJQUIwN0wzWXJJVndEcWhmTGZiaEw3bjdFWVhjdWlfWDU4VjFfTU55VlJoM3NBMjdnbmk4Z2I5ZnpBN1R6XzhrMnVwUFlucGh2UC01cDN4dDBNS3cyekIzdnVzVC1Lb0V0WFN0RVFReGtzZlBYYkh0cmpsdjdtd1dZQTF5TDNOVnpteWozd0tuLXdKOTBfaE1Kaw?oc=5"
-  },
-  {
-    "date": "2026-12-06",
-    "brand": "miniso",
-    "type": "营销",
-    "market": "东南亚",
-    "impact": 3,
-    "title": "名创优品新加坡Wisma Atria哈利波特圣诞快闪",
-    "note": "借哈利波特IP做圣诞快闪并设满额赠礼，反映其东南亚以IP联名拉动节日销售的常规打法，可对比国内节奏。",
-    "source": "misslobang.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0plRllycnR6cWUzZDNfdzNyOGxpWm9PMlFNYjB6N3llckVJS0N4bzBSX2tfamxmaXlUREZvdW1EUEJhVXRLVkRzSVIzMU5qZTJxXzU4cTAyTlZjNGJDR0tNOTlQNWVlZ0dzRGtid091TDNkbUcyYmdXT3hYYUpZcldPSTJEY082MHRKcDQzWlZ5RFVPb0xSYjFSNnp1djA?oc=5"
-  },
-  {
-    "date": "2026-12-06",
-    "brand": "miniso",
-    "type": "联名",
-    "market": "东南亚",
-    "impact": 3,
-    "title": "名创优品新加坡Wisma Atria开哈利波特快闪店",
-    "note": "哈利波特IP快闪落地新加坡核心商圈，显示名创在东南亚用强IP拉客流，需关注其对当地潮玩竞品的分流。",
-    "source": "Alvinology",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjFoTHhyN1BQNFRjTFRWNFhSRVBITm5FTklwa3ZESmxDLTRMMDVlUzRlM25ZSlBZUE1DQ3lVWDBLMXY5NzFDeWJfZzBYWXA1N3VSMGxnaEptWEFqSWVnZXJvbVc4NjNMYjdTam5MRVdZUHhLME4zYlljQ1hXMlVDMGkzMUVhMTN1MGlzdDdDQjM0Ukpnc1dEVXVVWDViYlMxOXR4WTFNbEJCMUFFeUFrQ29DOTNKUQ?oc=5"
-  },
-  {
-    "date": "2026-12-06",
-    "brand": "popmart",
-    "type": "联名",
-    "market": "韩国",
-    "impact": 4,
-    "title": "泡泡玛特与EXO推出联名系列",
-    "note": "绑定顶流韩团可快速撬动东南亚与全球粉丝经济，是泡泡玛特IP联名升级信号，名创需评估同类明星IP资源。",
-    "source": "新浪网",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rN1JpTnJ6ZXhxWHFGZjFTclJmcGxMSERod290S2pjZkRSWFVDMmx3bzlrZHRiTTJMV2ZpUmhNcXdiSEpfakQ0cDl2QVl0Vkg3QUlZYlRVNXM2cnpOQnQwdlpWZw?oc=5"
   }
 ];
 
