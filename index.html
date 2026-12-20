@@ -711,7 +711,7 @@
    单文件、零依赖、离线可用。数据快照 + 手动更新。
    ========================================================= */
 
-const SNAPSHOT_DATE = '2026-12-20';
+const SNAPSHOT_DATE = '2026-12-21';
 
 /* ---------- 品牌 ---------- */
 const BRANDS = [
@@ -809,12 +809,34 @@ const SEED_EVENTS = [
   },
   {
     "date": "2026-12-19",
+    "brand": "popmart",
+    "type": "开店",
+    "market": "北美",
+    "impact": 5,
+    "title": "泡泡玛特美国首家旗舰店纽约开业，在美门店破100家",
+    "note": "泡泡玛特以第五大道旗舰店加百店规模完成北美渠道跃迁，直接对标名创优品海外扩张节奏，需评估其IP零售对北美客流的虹吸效应。",
+    "source": "新浪网",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5INnNmRmNaaVJaRHlSRGc4RTBDYmxmcDZwQl94MWg0UF9qc2xOaEk5bENVRVpWeGtnWHJvOGRwQkdoa01UQTh2UU5mQnh3Y25fSXNqeTRtbTBiT0ZTaHNDRDBSMFhlVDIyY2szZEVGVmU?oc=5"
+  },
+  {
+    "date": "2026-12-19",
+    "brand": "popmart",
+    "type": "营销",
+    "market": "中国",
+    "impact": 4,
+    "title": "泡泡玛特星星人成央视春晚吉祥物，小羊盲盒炒至388元",
+    "note": "借春晚国民级IP实现破圈，二级市场溢价近三倍验证IP变现力，名创优品需警惕其抢占春节档潮玩消费心智。",
+    "source": "财联社",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0MElKbEl3RENCTkRnNTNnZEFTNWViZkM4a0NQRTRodG1yd3h4M0cyV3NzTTM3MjNUTFdiM2tfUnd1Nk5PN1FmRA?oc=5"
+  },
+  {
+    "date": "2026-12-19",
     "brand": "miniso",
     "type": "产品",
     "market": "中国",
     "impact": 3,
-    "title": "名创优品推YOYO云养IP及哈利波特联名",
-    "note": "名创以自有IP云养加哈利波特联名双线推进，强化IP化转型，需关注其自有IP孵化节奏与授权成本。",
+    "title": "名创优品推YOYO云养与CHOUCHOU哈利波特联名",
+    "note": "自有IP加头部IP双线并行，显示其从渠道商向IP运营转型，跟踪其联名转化率与自有IP复购表现。",
     "source": "品玩",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14Q3dOd0ZFOUdhNXdEMWd5czhNbEVLeXZhNWRpTmN4VHQwcGVhVXVvXzBYVV84YW40WWQ3RmVOWXVCd2JDVXNEeA?oc=5"
   },
@@ -824,10 +846,32 @@ const SEED_EVENTS = [
     "type": "供应链",
     "market": "中国",
     "impact": 3,
-    "title": "名创优品CMF材料研究院落地东莞",
-    "note": "自建材料工艺研发能力，意在提升潮玩质感与差异化，对TOP TOY等竞品的工艺竞争形成压力。",
+    "title": "名创优品CMF新材料研究院落地东莞",
+    "note": "以材料工艺构筑潮玩差异化壁垒，回应泡泡玛特工艺竞争，需跟踪其新品质感与成本结构变化。",
     "source": "东方财富",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MdGVLYTNnc214eVBEdE1kYUxBaWY5MjQ2UFNVa2ZadmtvXy1zZTZtcjNIdTNuWEhhVzVHMkJZQ3V5U2psVWF0TGdmZC1oVjN1X1B5OHpRcjJtaDgzTzlsSFR6aw?oc=5"
+  },
+  {
+    "date": "2026-12-19",
+    "brand": "miniso",
+    "type": "舆情",
+    "market": "中国",
+    "impact": 2,
+    "title": "名创优品门店排名垫底罚员工、强制站立引争议",
+    "note": "劳资舆情持续发酵，可能影响品牌形象与门店人力成本，需监测其公关应对及后续用工政策调整。",
+    "source": "网易新闻客户端",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02T1NrN1BVZHVCRlEwbW9OWGxuLUNVVTJ5dFQxR2Z2QXV6UWJtaHVCVWtwNGFtT0otM3oxT3N3czZjQ0drdmd3ZjUtV2xlcGFnS3pv?oc=5"
+  },
+  {
+    "date": "2026-12-19",
+    "brand": "miniso",
+    "type": "舆情",
+    "market": "中国",
+    "impact": 1,
+    "title": "名创优品12315新增8件投诉，涉售后服务",
+    "note": "售后投诉集中出现，属日常舆情弱信号，可纳入服务质量趋势观察但不构成战略变化。",
+    "source": "证券之星",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94eF8ySEpLdlJSc0h5Mi1veXltWURvTW1UVGlKd1pCa0pGRXJuZVhkekhCX2RZMWd0NFZFc18zaU1uSmxLN1AzMGY0VjdsOWJtOGJoTEpDM1ItWHdjRVYwZ3FaMUk?oc=5"
   },
   {
     "date": "2026-12-19",
@@ -1235,50 +1279,6 @@ const SEED_EVENTS = [
     "note": "以哈利波特IP做线下沉浸式圣诞营销，属季节性引流动作，可观察其对门店客流的拉动效果。",
     "source": "手机新浪网",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03Ung1djQydlFYLUJxd3o1cDBnNC1ScDY0VzZfMmNuM2JCQmtpcFRFanpSdUNYeU5fdkNuNHlwbWhudXNwdWw4MjdUVmlRbGxsNVByM1F3bUoxZzQ5Z2xLQk9USQ?oc=5"
-  },
-  {
-    "date": "2026-12-13",
-    "brand": "miniso",
-    "type": "财报",
-    "market": "中国",
-    "impact": 3,
-    "title": "高盛:11月中国IP零售线上名创优品加速",
-    "note": "第三方数据显示名创线上增速领先，可作为其国内动销回暖的佐证，需对比泡泡玛特等分化表现。",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdWpNeVRFcGpQcXMxUzcyNmJIYVk1ZzFHVGEwNy0wb0lQQzhGM04tajFlWDh5YkdmR3VFNGM1TzlkdkFwWG1jeHd0NkRkdjhNSFBTdGV5UDFZelB5SzRRLXEwLVFZOTVsZHh3?oc=5"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "popmart",
-    "type": "开店",
-    "market": "北美",
-    "impact": 5,
-    "title": "泡泡玛特美国首家全球旗舰店12月18日纽约开业",
-    "note": "第五大道全球旗舰店是其北美战略里程碑，标志从经销转向直营大店，需跟踪开业表现与后续拓店节奏。",
-    "source": "东方财富网",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YeE1lcjNTa0NZLVhMaWtiUEtEVnFVMHBBNE1NLTVTZm10Z1ZwdzNPOWN3MUJxSDhlZGtGQk83b0FtYmNCb3VMQ1E4S0xScE5adjF2MEQwcjgyX1I4akNxXw?oc=5"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "popmart",
-    "type": "联名",
-    "market": "东南亚",
-    "impact": 3,
-    "title": "泡泡玛特与UGREEN推HACIPUPU充电系列",
-    "note": "IP授权跨界3C配件并在东南亚多国铺货，显示其IP变现多元化，需关注授权收入与区域渠道扩张。",
-    "source": "Back End News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUlvLVVMWFAxdVJKT05zV1dPVTFvR21YWlJCQ0V3eXdXOU83akJpUktmLXBCTUUtbTZ6UXNtaHkxUS04VU1Ia20yTUp2RVJZSV9TZlRZdzJuNmVxalZBNjhzVXc3elVYNGJlSGsyTjJERDR5ejJNUVA5YktybEc5WWQ0cTlWblNzTmfSAY8BQVVfeXFMUFNqRnB5SHBOUzBZMVQ0amU0X0N1TDFLX3VRT0Y2Q1BlYncyc3BtZ1FOdDFJbElodDhQV3J3S053bGcyNGVMOF9vbUFHS2JhSXljeWJwVzhUWnJ0QUltanlfNVA5Z1hpcHFtNTVhbkZWYmtOY3Z4YjRRUzhLSktOUHhoV1ljRU85cXMxbE9CT2c?oc=5"
-  },
-  {
-    "date": "2026-12-12",
-    "brand": "popmart",
-    "type": "联名",
-    "market": "中国",
-    "impact": 2,
-    "title": "喜茶携手Skullpanda推圣诞联名",
-    "note": "头部茶饮与泡泡玛特IP联动，属IP授权外溢营销，可观察其对Skullpanda热度与话题的加成。",
-    "source": "The Pop Insider",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bkNPUkxfa013VTZHaTRncjBRc1d3ZUVBWkhmMWwwUGJERW5nQTNXTkVyRjdabHgyU1JQMDJUOVJRS3RKRTQtLTQ4Mjk2WXlHOFlnRWNfenByWlZCNTVvXw?oc=5"
   }
 ];
 
