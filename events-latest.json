@@ -80,12 +80,23 @@
     "date": "2026-12-31",
     "brand": "miniso",
     "type": "战略",
-    "market": "全球",
-    "impact": 5,
-    "title": "名创优品全球门店超8600家，YOYO前三季GMV破10亿",
-    "note": "门店规模与原创IP双线突破，YOYO成十亿级IP，验证自有IP战略可复制，需跟踪其IP矩阵扩张节奏。",
-    "source": "亿邦动力网",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zcVh0S1VoVVFvdTZ6dmg5R01XZWczVkVSRmJxbFRDd3RhbHUyZGs5VEx5ZS1XN0VOLVRsUmZVY0hXT25IRnFIVmlPa0xsVHVvSDFlZzlxTlA?oc=5"
+    "market": "中国",
+    "impact": 4,
+    "title": "名创优品CMF新材料研究院落地东莞",
+    "note": "自建材料研发平台，意在降低IP衍生品成本并提升工艺壁垒，需关注其新品迭代速度与供应链议价能力。",
+    "source": "东方财富",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLOGsweVBwUGtuTk9BVVdoVC1pY1NpWUZzOHJiV3NGVkhieDJDYThUTk8wUlREMGFlcGloLXpuXzF2OWt2bE5PeWVVUFRkU3VZcFVkLVdCenYtY0k2THJWVg?oc=5"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "miniso",
+    "type": "产品",
+    "market": "中国",
+    "impact": 4,
+    "title": "名创优品原创IP YOYO前三季度GMV破10亿",
+    "note": "自有IP首次跑出十亿级体量，验证其从渠道商向IP运营商转型，对泡泡玛特构成直接分流压力。",
+    "source": "搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGFDTWhGV3hlbm1tWGJyWWZVbzFmcHdQaUh2aXdWY29ydUo5MjFYTXNFQVdMdFlIeldmZjNQZ0x5enk1WURtZktJdmlWSFA5Tmx2MjRHRFRKTzZKaVRqNVNIQ1BqaWxZcEJreHlESHNKSU1HWk5RNEtlQmI4WDJoNVR5eFNtcmZM?oc=5"
   },
   {
     "date": "2026-12-31",
@@ -93,32 +104,76 @@
     "type": "舆情",
     "market": "中国",
     "impact": 3,
-    "title": "名创优品离职店长爆料用工乱象，社保争议发酵",
-    "note": "用工合规负面舆情持续发酵，可能影响品牌形象与门店扩张节奏，需关注后续监管与公关应对。",
+    "title": "名创优品离职店长爆料用工乱象",
+    "note": "社保与用工争议被媒体放大，可能影响品牌形象及加盟商信心，需跟踪后续监管与公关应对。",
     "source": "维科号",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pcHJxSzl1MnE1TGdabGFDaEt0cGluYVJzYTFlci1EVFJRbGNFTFZlM2Y3RlAxWWxIMXAwT1pXcTZzR2lmWC1XTVQwZm5IYzha?oc=5"
   },
   {
     "date": "2026-12-31",
     "brand": "miniso",
-    "type": "供应链",
+    "type": "营销",
+    "market": "全球",
+    "impact": 3,
+    "title": "名创优品获Ipsos全球信任标杆品牌",
+    "note": "第三方背书强化其出海信任度，利于海外商场谈判与加盟扩张，属品牌资产积累信号。",
+    "source": "MINISO",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wWkowbjRvd05vRkdYNGRwbGRNd0Z4dkZmR19BZlZ3UjhURmxJWG5BbkUwN0pMM1VuVmhIalE4eWxBcGlvdmlvSURzZVcwdWVpRWxJMA?oc=5"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "popmart",
+    "type": "战略",
+    "market": "全球",
+    "impact": 4,
+    "title": "泡泡玛特年内回购36.43亿港元",
+    "note": "大规模回购叠加纽约旗舰店与春晚曝光，显示其以资本与IP双线稳住估值，需关注调整年后的增长重启。",
+    "source": "证券之星",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cTY3NlVkdkFCbHVEbUt3eER3YlAwU2tncnZRd1l6Sy1wOGdMeTktVlBCM2ozeEVTTzRlaUt3cWtXcy04Y3NHazB0cjI4YmZReF9XWGNOLUlmQ2I5Wi10SzZR?oc=5"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "popmart",
+    "type": "战略",
     "market": "中国",
     "impact": 3,
-    "title": "名创优品CMF新材料研究院落地东莞",
-    "note": "自建材料与工艺平台强化IP产品差异化与成本控制，是供应链纵深布局信号，值得跟踪其新品落地效率。",
-    "source": "东方财富",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLOGsweVBwUGtuTk9BVVdoVC1pY1NpWUZzOHJiV3NGVkhieDJDYThUTk8wUlREMGFlcGloLXpuXzF2OWt2bE5PeWVVUFRkU3VZcFVkLVdCenYtY0k2THJWVg?oc=5"
+    "title": "泡泡玛特复盘三家食品超市业态",
+    "note": "从潮玩向食品零售延伸，属品类扩张试验，若跑通将改变其门店模型，值得跟踪单店数据。",
+    "source": "CBNData-第一财经商业数据中心",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LaVZaQkZzZTFHU0FiV1dNeXNIVVlyekdIM1M2WGRnSkc3dFJaenJGaTA2X184Rzc3amFZZTQ3ME1TME1sWU56WmZOU3IzRmFaVUhUYg?oc=5"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "popmart",
+    "type": "产品",
+    "market": "中国",
+    "impact": 3,
+    "title": "泡泡玛特星星人新系列节奏加快",
+    "note": "两个月内连推新系列，反映爆款焦虑下的高频上新策略，需评估其对库存与二手价格的冲击。",
+    "source": "雪球",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS1U0Y3V2VUwtSHE1TkJkSEM2OEpfbVFVZ3Jpa2pvcldZdGRrekRqZlBGczBYU0N5dFJXYmkyVXVsdjZJeVJkQzZPWXIydFlHT2libVpR?oc=5"
+  },
+  {
+    "date": "2026-12-31",
+    "brand": "daiso",
+    "type": "战略",
+    "market": "韩国",
+    "impact": 3,
+    "title": "易买得将Wow Shop引入Everyday对标大创",
+    "note": "韩国本土零售巨头加码低价杂货，直接挤压大创门店客流，需跟踪大创在韩的应对与价格战。",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zQ3dFVy1QN25zbUpIZ3d5Si01VWhwSlJwdXFXMW04V2NpTTdMeFY4dlZidDN5NG4wcDh4QVZhUVJScHYzcXZlV0NKYnQ5ZUhzeUtn?oc=5"
   },
   {
     "date": "2026-12-31",
     "brand": "miniso",
-    "type": "营销",
+    "type": "战略",
     "market": "全球",
-    "impact": 2,
-    "title": "名创优品获益普索评为全球信任基准品牌",
-    "note": "第三方信任背书有助于海外市场品牌溢价，属常规声誉营销，对竞争格局影响有限。",
-    "source": "MINISO",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wWkowbjRvd05vRkdYNGRwbGRNd0Z4dkZmR19BZlZ3UjhURmxJWG5BbkUwN0pMM1VuVmhIalE4eWxBcGlvdmlvSURzZVcwdWVpRWxJMA?oc=5"
+    "impact": 5,
+    "title": "名创优品全球门店超8600家，YOYO前三季GMV破10亿",
+    "note": "门店规模与原创IP双线突破，YOYO成十亿级IP，验证自有IP战略可复制，需跟踪其IP矩阵扩张节奏。",
+    "source": "亿邦动力网",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zcVh0S1VoVVFvdTZ6dmg5R01XZWczVkVSRmJxbFRDd3RhbHUyZGs5VEx5ZS1XN0VOLVRsUmZVY0hXT25IRnFIVmlPa0xsVHVvSDFlZzlxTlA?oc=5"
   },
   {
     "date": "2026-12-31",
@@ -141,17 +196,6 @@
     "note": "从潮玩向食品超市延伸，探索IP+零售新场景，若跑通将打开第二增长曲线，需跟踪其门店模型。",
     "source": "搜狐网",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3Q4d2JjdHlvRmo4WE9rMW5aSzhhcnpRVlEzVlFSS0NyQmxfb2lhQ0Fyd3o1UzlLR1FUMHhxTVRoaHM3Y0FiNjFRMG1jSzJKY0owcUlPRUNObEszQ0hsR3lZZU9YSzQ3SDFuODQ4R1ZqcDBvYUdOajNXRFprREVWM1ZkU0stUW91?oc=5"
-  },
-  {
-    "date": "2026-12-31",
-    "brand": "popmart",
-    "type": "财报",
-    "market": "中国",
-    "impact": 3,
-    "title": "泡泡玛特年内累计回购36.43亿港元",
-    "note": "大规模回购显示管理层对估值信心，属资本运作信号，间接反映其现金流与股东回报策略。",
-    "source": "证券之星",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13cTY3NlVkdkFCbHVEbUt3eER3YlAwU2tncnZRd1l6Sy1wOGdMeTktVlBCM2ozeEVTTzRlaUt3cWtXcy04Y3NHazB0cjI4YmZReF9XWGNOLUlmQ2I5Wi10SzZR?oc=5"
   },
   {
     "date": "2026-12-30",
@@ -504,49 +548,5 @@
     "note": "跨界3C联名扩展IP使用场景，强化东南亚市场渗透，跟踪其品类扩张对名创产品线的启示。",
     "source": "Bangkok Post",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEpXbkY5bjRyWXdOZlhzdHZhenZOSG1pdi1JdEd5b3I2bmprODBfRnpuTlVodGp4WFJJY2RhWE9Fd29qSzdkdnVEQnNNZFR0WHZtbTBhV3h6NzVDc0ZZOG9NOTVHcmNwLV9DdC1VUUZ4YUhoS2tCeXZadmcxWEh1eHVGdEl1THMtUW0tVVhKb21vNXg4UkVZUnFINUdZM2h6X3hCTDhSc0hlSlVuTHlrZA?oc=5"
-  },
-  {
-    "date": "2026-12-27",
-    "brand": "miniso",
-    "type": "舆情",
-    "market": "中国",
-    "impact": 3,
-    "title": "名创优品被曝基层员工社保未缴齐",
-    "note": "用工合规争议或影响品牌口碑与招聘，需跟踪官方回应及后续监管动作。",
-    "source": "网易新闻客户端",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QN0NXOGpfVzVMZDhNcU5aVzNSR2NzdTVyc2dzVmJmdVFBUElXZlhSdkpySTUzdkxoUmVYZnlrdVU4NnZsN1NYUVJnRC1YcWJEUlRJ?oc=5"
-  },
-  {
-    "date": "2026-12-27",
-    "brand": "popmart",
-    "type": "战略",
-    "market": "中国",
-    "impact": 3,
-    "title": "泡泡玛特城市乐园入选文旅好品牌案例",
-    "note": "乐园业务获官方背书，显示其从零售向文旅场景延伸，需跟踪乐园客流与变现。",
-    "source": "凤凰网",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mekxjLVJBcmd3dzVPUmFTaGh5VDFJRWJTdlZPZ1JkcjMxY2RkTGJJZ2RzMjVnS0VyejJlUUhqUXpMa1dMXzFfaGtyMkxoOUxfOEE?oc=5"
-  },
-  {
-    "date": "2026-12-27",
-    "brand": "popmart",
-    "type": "产品",
-    "market": "中国",
-    "impact": 3,
-    "title": "泡泡玛特开始尝试卖衣服",
-    "note": "IP服饰化是变现边界扩张信号，需评估其品类延伸对潮玩主业的协同与风险。",
-    "source": "新浪网",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kT0dJNUc1dGh6WUc1MWpqaXdfM0xHTy13YmltS3lmZTdIeFdGNG9kcGNEQ1NrTHZrYjVCT0padTJvLUNUNDloX2tIZnpWT25ieDZVdS0yWDVfc245NDJQSmNwUQ?oc=5"
-  },
-  {
-    "date": "2026-12-27",
-    "brand": "popmart",
-    "type": "战略",
-    "market": "全球",
-    "impact": 3,
-    "title": "南华早报评泡泡玛特后LABUBU长期战略",
-    "note": "外媒关注其IP热度退潮后的长期打法，可作为评估其增长可持续性的参考。",
-    "source": "South China Morning Post",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVU1nYWJQclJGbTlJa3dHeE9DcFRMVERVRFZrZXpKVEJZNFhEWFJrbUdXRHFWdkxERlVQTWV3SUZ2b3g1YVNhN1k2SVNlNm9CR2ctaE1NSXl3bm1hNUVuQURvckV5ejZRc0FjdXhJNWUxSjFueHpqejNqYUU4eWRsMjVXZmNxd1lOeXNNNTVtczQxN0Nqc2NqZGdmWGkyWkpOU0VJNDhnMWhjVU4zRHJOV3k1LUxxaEHSAbcBQVVfeXFMTUlqT3hwWnZTRkhKa0dTQmNEd01raGFoaXhrZVFQa0oxVm9GYWpwZFQ0OXBwTnU3RFYySlJtTGRWZDF2SG9fam5keWVLYWFuYWpWS3NfQlM0NFdlSjN5Zk83ZkhnQ3l6QWpVakV1VnNqX2pueGNFZ1NhQUY2WFd1WUFMSVJHLW9qM3RDdkZvMTJKZFV1NjhZenRoWk1Hdno3ejYyalZHdmNKVnRKWjJzYlMtVkxfblR3?oc=5"
   }
 ]
